@@ -1,0 +1,103 @@
+{
+  "name": {
+    "en": "IR Thermostat"
+  },
+  "class": "thermostat",
+  "images": {
+    "small": "{{driverAssetsPath}}/images/small.png",
+    "large": "{{driverAssetsPath}}/images/large.png"
+  },
+  "capabilities": [
+    "target_temperature",
+    "measure_temperature",
+    "thermostat_mode",
+    "fan_speed"
+  ],
+  "capabilitiesOptions": {
+    "target_temperature": {
+      "min": 18,
+      "max": 30,
+      "step": 1
+    },
+    "thermostat_mode": {
+      "values": [
+        { "id": "off", "title": { "en": "Off" } },
+        { "id": "heat", "title": { "en": "Heat" } },
+        { "id": "cool", "title": { "en": "Cool" } },
+        { "id": "auto", "title": { "en": "Auto" } },
+        { "id": "dry", "title": { "en": "Dry" } },
+        { "id": "fan_only", "title": { "en": "Fan Only" } }
+      ]
+    }
+  },
+  "pair": [
+    {
+      "id": "list_devices",
+      "template": "list_devices",
+      "navigation": { "next": "add_devices" }
+    },
+    {
+      "id": "add_devices",
+      "template": "add_devices"
+    }
+  ],
+  "settings": [
+    {
+      "type": "group",
+      "label": { "en": "Broadlink" },
+      "children": [
+        {
+          "id": "ip_address",
+          "type": "text",
+          "label": { "en": "Broadlink RM IP Address" },
+          "value": "",
+          "hint": { "en": "IP address of your Broadlink RM device (e.g. 192.168.1.100)" }
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "label": { "en": "SmartIR" },
+      "children": [
+        {
+          "id": "codes_file",
+          "type": "dropdown",
+          "label": { "en": "IR Codes File" },
+          "value": "1291",
+          "hint": { "en": "SmartIR codes file for your AC model" },
+          "values": [
+            { "id": "1280", "label": { "en": "Fujitsu AR-RBE1E (1280)" } },
+            { "id": "1281", "label": { "en": "Fujitsu (1281)" } },
+            { "id": "1282", "label": { "en": "Fujitsu AR-JW11 (1282)" } },
+            { "id": "1283", "label": { "en": "Fujitsu AR-AB5 (1283)" } },
+            { "id": "1284", "label": { "en": "Fujitsu AR-REG1U (1284)" } },
+            { "id": "1285", "label": { "en": "Fujitsu AR-RCE1E / AR-PZ2 (1285)" } },
+            { "id": "1286", "label": { "en": "Fujitsu AR-JE5 (1286)" } },
+            { "id": "1287", "label": { "en": "Fujitsu ASYG-LMCE / AR-REB1E / AR-REM7E / AR-REW2E (1287)" } },
+            { "id": "1288", "label": { "en": "Fujitsu AR-AB8 (1288)" } },
+            { "id": "1289", "label": { "en": "Fujitsu AR-REW1E (1289)" } },
+            { "id": "1290", "label": { "en": "Fujitsu AR-RFL7J (1290)" } },
+            { "id": "1291", "label": { "en": "Fujitsu AR-REF1E (1291)" } },
+            { "id": "1292", "label": { "en": "Fujitsu ASYG18LF / AR-RY12 (1292)" } },
+            { "id": "1293", "label": { "en": "Fujitsu ASYG07LM / AR-REB1E (1293)" } },
+            { "id": "1294", "label": { "en": "Fujitsu AR-RY4 (1294)" } },
+            { "id": "999999", "label": { "en": "Fujitsu AR-REF3E (999999)" } }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "label": { "en": "Temperature Sensor" },
+      "children": [
+        {
+          "id": "temperature_sensor_id",
+          "type": "text",
+          "label": { "en": "Temperature Sensor Device ID" },
+          "value": "",
+          "hint": { "en": "Homey device ID of an external temperature sensor. Find it in Homey Developer Tools." }
+        }
+      ]
+    }
+  ]
+}

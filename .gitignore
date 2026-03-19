@@ -1,0 +1,6 @@
+node_modules/
+/app.json
+
+
+# Added by Homey CLI
+/.homeybuild/

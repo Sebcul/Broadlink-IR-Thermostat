@@ -1,0 +1,16 @@
+{
+  "type": "enum",
+  "title": {
+    "en": "Fan Speed"
+  },
+  "uiComponent": "picker",
+  "getable": true,
+  "setable": true,
+  "values": [
+    { "id": "auto", "title": { "en": "Auto" } },
+    { "id": "high", "title": { "en": "High" } },
+    { "id": "med", "title": { "en": "Medium" } },
+    { "id": "low", "title": { "en": "Low" } },
+    { "id": "quiet", "title": { "en": "Quiet" } }
+  ]
+}

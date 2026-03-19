@@ -1,0 +1,23 @@
+{
+  "id": "com.sebcul.ir-thermostat",
+  "version": "1.0.0",
+  "compatibility": ">=5.0.0",
+  "sdk": 3,
+  "platforms": ["local"],
+  "name": {
+    "en": "Broadlink IR Thermostat"
+  },
+  "description": {
+    "en": "Control your AC via IR using Broadlink and SmartIR codes"
+  },
+  "category": ["climate"],
+  "brandColor": "#3498db",
+  "permissions": ["homey:manager:api"],
+  "author": {
+    "name": "sebcul"
+  },
+  "images": {
+    "small": "/assets/images/small.png",
+    "large": "/assets/images/large.png"
+  }
+}

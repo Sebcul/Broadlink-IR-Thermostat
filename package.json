@@ -1,0 +1,12 @@
+{
+  "name": "com.sebcul.ir-thermostat",
+  "version": "1.0.0",
+  "main": "app.js",
+  "scripts": {
+    "test": "node --test test/**/*.test.js"
+  },
+  "dependencies": {
+    "node-broadlink": "^2.4.1",
+    "homey-api": "^3.7.1"
+  }
+}

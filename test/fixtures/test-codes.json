@@ -1,0 +1,96 @@
+{
+  "manufacturer": "TestBrand",
+  "supportedModels": ["TEST-1"],
+  "commandsEncoding": "Base64",
+  "supportedController": "Broadlink",
+  "minTemperature": 18,
+  "maxTemperature": 22,
+  "precision": 1,
+  "operationModes": ["heat", "cool", "heat_cool", "dry", "fan_only"],
+  "fanModes": ["auto", "high", "low"],
+  "swingModes": ["off", "vertical"],
+  "commands": {
+    "off": "OFF_CODE_BASE64",
+    "on": "ON_CODE_BASE64",
+    "heat": {
+      "auto": {
+        "off": {
+          "18": "HEAT_AUTO_OFF_18",
+          "19": "HEAT_AUTO_OFF_19",
+          "20": "HEAT_AUTO_OFF_20",
+          "21": "HEAT_AUTO_OFF_21",
+          "22": "HEAT_AUTO_OFF_22"
+        },
+        "vertical": {
+          "18": "HEAT_AUTO_VERT_18",
+          "19": "HEAT_AUTO_VERT_19",
+          "20": "HEAT_AUTO_VERT_20",
+          "21": "HEAT_AUTO_VERT_21",
+          "22": "HEAT_AUTO_VERT_22"
+        }
+      },
+      "high": {
+        "off": {
+          "18": "HEAT_HIGH_OFF_18",
+          "19": "HEAT_HIGH_OFF_19",
+          "20": "HEAT_HIGH_OFF_20",
+          "21": "HEAT_HIGH_OFF_21",
+          "22": "HEAT_HIGH_OFF_22"
+        }
+      },
+      "low": {
+        "off": {
+          "18": "HEAT_LOW_OFF_18",
+          "19": "HEAT_LOW_OFF_19",
+          "20": "HEAT_LOW_OFF_20",
+          "21": "HEAT_LOW_OFF_21",
+          "22": "HEAT_LOW_OFF_22"
+        }
+      }
+    },
+    "cool": {
+      "auto": {
+        "off": {
+          "18": "COOL_AUTO_OFF_18",
+          "19": "COOL_AUTO_OFF_19",
+          "20": "COOL_AUTO_OFF_20",
+          "21": "COOL_AUTO_OFF_21",
+          "22": "COOL_AUTO_OFF_22"
+        }
+      }
+    },
+    "heat_cool": {
+      "auto": {
+        "off": {
+          "18": "AUTO_AUTO_OFF_18",
+          "19": "AUTO_AUTO_OFF_19",
+          "20": "AUTO_AUTO_OFF_20",
+          "21": "AUTO_AUTO_OFF_21",
+          "22": "AUTO_AUTO_OFF_22"
+        }
+      }
+    },
+    "dry": {
+      "auto": {
+        "off": {
+          "18": "DRY_AUTO_OFF_18",
+          "19": "DRY_AUTO_OFF_19",
+          "20": "DRY_AUTO_OFF_20",
+          "21": "DRY_AUTO_OFF_21",
+          "22": "DRY_AUTO_OFF_22"
+        }
+      }
+    },
+    "fan_only": {
+      "auto": {
+        "off": {
+          "18": "FAN_AUTO_OFF_18",
+          "19": "FAN_AUTO_OFF_19",
+          "20": "FAN_AUTO_OFF_20",
+          "21": "FAN_AUTO_OFF_21",
+          "22": "FAN_AUTO_OFF_22"
+        }
+      }
+    }
+  }
+}
